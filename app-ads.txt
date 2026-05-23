@@ -1,3 +1,4 @@
+ownerdomain=https://codekidcody.github.io/app-ads.txt
 adagio.io, 1522, RESELLER
 adagio.io, 1575, RESELLER
 adform.com, 3400, RESELLER, 9f5210a2f0999e32
